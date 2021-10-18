@@ -1,0 +1,1 @@
+[Home](https://github.com/Fammy001/Club-Colony/wiki)
