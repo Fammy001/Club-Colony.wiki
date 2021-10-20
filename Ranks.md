@@ -21,3 +21,15 @@ There are 3 paid ranks too which helps server directly, those are:-
 3) VIP++
 
 There are more ranks which can not be obtain easily those are youtuber, builder, staff, staff+, manager and there is 1 rank which is impossible to get at that is _owner (only for fammy001)_
+
+
+# Free Ranks
+
+## Player
+Player rank is the most basic rank you gets when joining the server for the first time after linking your account to discord you will get more ranks and perks
+
+### Commands
+* **/ah** - opens auction house where you can buy and sell stuffs
+* **/ah search <item name>** - serch an particular item in auction house
+* **/ah sell <price> - sell in-hand item to auction house (max- 2 items at a time)
+* **/back** - Teleport you to your previous location (overworld only)
