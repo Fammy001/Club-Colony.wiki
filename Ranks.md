@@ -4,7 +4,7 @@ There are free as well as paid ranks to buy paid ranks join [Discord](https://di
 **Free ranks**
 
 currently there are 8 free ranks which you can get, those are:-
-1) [Player](https://github.com/Fammy001/Club-Colony/wiki/Ranks#free-ranks)
+1) [Player](https://github.com/Fammy001/Club-Colony/wiki/Ranks#player)
 2) Member 
 3) Newbie
 4) Child
