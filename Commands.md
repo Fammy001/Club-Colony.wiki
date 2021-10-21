@@ -45,8 +45,17 @@ Delete your home's. Type "/delhome <homename>" if you have more than 1 home
 ### Ranks Perks
 * All ranks are allowed
 
+# /discord
+Gives you invite of our [Discord](https://discord.gg/YG6mw38n2k) server in-game
+
+### Ranks Perks
+* All rank have access to it
+
 # /discord link
 Gives you a 4 digit numerical code which you have to dm to "MC Servant" bot on our [Discord](https://discord.gg/YG6mw38n2k). After linking your account to [Discord](https://discord.gg/YG6mw38n2k) you will get member rank and more ranks after you level up on [Discord](https://discord.gg/YG6mw38n2k). To level up on [Discord](https://discord.gg/YG6mw38n2k) just chat and enjoy
+
+### Ranks Perks
+* All rank have access to it
 
 # /fly
 Enable fly mode. During fly mode players also don't take fall damage
