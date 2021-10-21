@@ -175,4 +175,4 @@ Teleport you to pvp area of our server
 ### Ranks Perks
 * All rank have access to it
 
-## If you know any command this is not listed here please make a ticket on your discord server or dm the owner we will list it here
+## If you know any command this is not listed here please make a ticket on your [Discord Server ](https://discord.gg/YG6mw38n2k)or dm the owner we will list it here
