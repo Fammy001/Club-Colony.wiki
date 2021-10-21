@@ -1,0 +1,178 @@
+All commands are written alphabet wise. 
+
+**<> , ( ) , " " are not included in commands they are just to explain you**
+
+# /abandonallclaims
+This is delete all your claims after typing /abandonallclaims type "/abandonallclaims confirm" to delete all claims
+
+### Ranks Perks
+* all ranks are allowed to use this command
+
+# /afk
+Make you afk (away from keyboard)
+
+### Ranks Perks
+* Adult & above can use this command
+* Parent & above will not get kicked after using this command
+* Grandparent & vip's get auto afk after 5 min of inactive
+* VIP's can also set set afk message
+
+# /back
+Teleports you the your previous location
+
+### Ranks Perks
+* Player rank can tp only in overworld
+* Members & above can tp to anywhere 
+
+# /buyclaimblocks <amount>
+Each claim block cost 10$ and you also gets 10 blocks every minute
+
+### Ranks Perks
+* All ranks are allowed
+
+# /containertrust <playername>
+Give access to interact with chest,barrel,shulker,etc. in your claim
+note :- stand inside of the claim of which you want to give acces if you stand outside it will give access to your all claims
+
+### Ranks Perks
+* All ranks are allowed
+
+# /delhome
+Delete your home's. Type "/delhome <homename>" if you have more than 1 home
+
+### Ranks Perks
+* All ranks are allowed
+
+# /fly
+Enable fly mode. During fly mode players also don't take fall damage
+
+### Ranks perks
+* VIP+, VIP++, Builder & Staff+ have access to this command
+* VIP++ has auto enable fly
+
+# /heal
+Heals your all heart and hunger. This command has 6 hour cooldown
+
+### Ranks Perks
+* Only VIP's have access to this command
+
+# /home
+Teleport you back to home
+
+### Ranks Perks
+* All ranks have access to this command
+
+# /ignore <playername>
+Tired of someone msg in server? don't want to see annoy people in chat? Use this commands to hide those players chat who annoy you
+
+### Ranks Perks
+* All player have access to this command
+
+# /msg <playername>
+Send a private message to a player
+
+### Ranks Perks
+* All ranks can use this
+
+# /pay <amount> <playername>
+Pay a particular amount(money) to a particular person
+
+### Ranks Perks
+* All ranks have access to this command
+* Members can also pay offline players and multiple player at a time
+
+# /repair
+Repair the tool/armor in your hand. This command has 6 hour cooldown on it
+
+### Ranks Perks
+* Only VIP's have access to this command
+
+# /sethome
+Set your home you can later teleport to that home by using "/home" command. High ranks can also set multiple homes by giving there home a name type "/home <name>" to set a different home then to go to that home type "/home <home name>"
+
+### Ranks Perks
+* All players have access to this command
+* Players can set 1 home
+* Member default home is there is bed
+* Teen can set 2 homes
+* Parents can set 3 homes
+* VIP can set 5 homes
+* VIP+ can set 8 homes
+* VIP++ can set 10 homes
+
+# /shop
+Open a shop menu anywhere 
+
+### Ranks Perks
+* only VIP's have acces to this command because we have shop setup at spawn type "/spawn" to go to spawn
+
+# /spawn
+Teleport you to our server spawn where you can find alot of stuff
+
+### Ranks Perks
+* All ranks have access to this command
+
+# /tpa <playername>
+Send a teleport request to player
+
+### Ranks Perks
+* All rank have access to it
+
+### /tpaccept
+Accept the teleport request of a player
+
+### Ranks Perks
+* All rank have access to it
+
+# /tpadecilne or /tpadeny
+Decline/deny the teleportion request of a player
+
+### Ranks Perks
+* All rank have access to it
+
+# tpahere <playername>
+Send a teleport request to a player to come at you
+
+### Ranks Perks
+* All rank have access to it
+
+# /trapped
+If you stuck or trapped in someone else build use this command and it will teleport you outside of that claimed area
+
+### Ranks Perks
+* Member & above rank have access to it
+
+# /trust <playername>
+Give full access of your claim to a player
+note :- stand inside of the claim of which you want to give acces if you stand outside it will give access to your all claims
+
+### Ranks Perks
+* All rank have access to it
+
+# /trustlist
+Show the list of people whom you gave access to your claims
+
+### Ranks Perks
+* All rank have access to it
+
+# /untrust <playername>
+untrust a player from your claim
+
+### Ranks Perks
+* All rank have access to it
+
+# /vanish
+Vanishes you from the server but you will still be able to play. Other players can't see you a good way to troll others
+
+### Ranks Perks
+* VIP can use this command 
+* VIP+ can pvp during vanish
+* VIP++ can even see other vanish people
+
+# /wrap pvp
+Teleport you to pvp area of our server
+
+### Ranks Perks
+* All rank have access to it
+
+## If you know any command this is not listed here please make a ticket on your discord server or dm the owner we will list it here
