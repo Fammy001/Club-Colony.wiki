@@ -1,7 +1,7 @@
 # Ranks
 There are free as well as paid ranks to buy paid ranks join [Discord](https://discord.gg/YG6mw38n2k)
 
-**Free ranks**
+## Free ranks
 
 currently there are 8 free ranks which you can get, those are:-
 1) Player
@@ -13,7 +13,7 @@ currently there are 8 free ranks which you can get, those are:-
 7) Parent
 8) Grandparent
 
-**Paid Ranks**
+## Paid Ranks
 
 There are 3 paid ranks too which helps server directly, those are:-
 1) VIP
