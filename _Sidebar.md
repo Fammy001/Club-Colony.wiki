@@ -1,3 +1,6 @@
-### [Home](https://github.com/Fammy001/Club-Colony/wiki)
+## [**Home**](https://github.com/Fammy001/Club-Colony/wiki)
 
-### [Server info](https://github.com/Fammy001/Club-Colony/wiki/Server-info)
+## [Server info](https://github.com/Fammy001/Club-Colony/wiki/Server-info)
+* [What is this club colony smp](https://github.com/Fammy001/Club-Colony/wiki/Server-info#what-is-club-colony-smp)
+* [Why do you play in club colony smp](https://github.com/Fammy001/Club-Colony/wiki/Server-info#why-do-you-play-in-club-colony)
+* [What are the features in SMP?](https://github.com/Fammy001/Club-Colony/wiki/Server-info#what-are-the-features-in-smp)
