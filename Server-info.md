@@ -16,3 +16,10 @@ There are alot of features and many more to come some of the main features are l
 * All version support (join from any version of Minecraft)
 * Regular events & Giveaways on discord
 * Paid ranks too which is direct support to the server
+
+# How to join SMP?
+### Java edition
+1. Open minecraft
+2. Click on multiplayer <img align="center" width="500" src="https://cdn.discordapp.com/attachments/839686116654448664/900936807624097842/unknown.png">
+3. Then click on Add server <img align="center" width="500" src="https://cdn.discordapp.com/attachments/839686116654448664/900938766825435136/unknown.png">
+4. 
