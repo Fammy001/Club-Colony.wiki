@@ -35,4 +35,10 @@ There are alot of features and many more to come some of the main features are l
    <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901017706747281409/step_6.PNG">  
 
 7. Open the Club Colony Discord Server and DM these 4-digit codes to the bot **MC Servant**  
-   <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901021448452321300/step_7_final.png">
+   <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901021448452321300/step_7_final.png">  
+
+8. You will be spawned in the Club Colony Spawn Area. Explore the place a bit and find **Section I**  
+   <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901024215812157460/2021-10-22_13.56.18.png">  
+
+9. Enter **Section I** and click on the "Non-existent" Player to start your survival journey.  
+   <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901024253531521054/2021-10-22_13.57.16.png"> 
