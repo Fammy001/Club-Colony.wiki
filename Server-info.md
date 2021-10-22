@@ -7,14 +7,14 @@ Club Colony focuses on the gameplay much more than anything any level of staff d
 # What are the features in SMP?
 There are alot of features and many more to come some of the main features are listed below:-
 * Custom generated terrian and structures
-* Discord linked which has alot features that help you to manage your account from discord but first link your discord else those features will not available for you
+* [Discord](https://discord.gg/YG6mw38n2k) linked which has alot features that help you to manage your account from [Discord](https://discord.gg/YG6mw38n2k) but first link your [Discord](https://discord.gg/YG6mw38n2k) else those features will not available for you
 * Crates (more comming soon)
 * Leveled mobs upto 100 levels of all hostile mobs which also gives you money on killing
 * Daily and hourly bonuses
 * Cracked support
 * Java + Bedrock (phone) cross-play support
 * All version support (join from any version of Minecraft)
-* Regular events & Giveaways on discord
+* Regular events & Giveaways on [Discord](https://discord.gg/YG6mw38n2k)
 * Paid ranks too which is direct support to the server
 
 # How to join SMP?
