@@ -28,17 +28,21 @@ There are alot of features and many more to come some of the main features are l
 4. Copy this IP: **play.clubcolony.in** and paste it in **Server Address**   
     <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901010345261428766/step_4_final.png">
 
-5. When you join the server , open the chat (by clicking **T**) and type /discord link   
+5. Now join the minecraft server, open the chat (by clicking **T**) and type /register **password**.  
+   (**NOTE**: Choose a strong password for your safety)  
+   <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901029123479195658/mid_step_XD.PNG">
+
+6. Now open the chat and type /discord link   
     <img align="centre" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901017405248118784/step_5.PNG">
 
-6. You will get a 4-digit code. Copy it.  
+7. You will get a 4-digit code. Copy it.  
    <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901017706747281409/step_6.PNG">  
 
-7. Open the Club Colony Discord Server and DM these 4-digit codes to the bot **MC Servant**  
+8. Open the Club Colony Discord Server and DM these 4-digit codes to the bot **MC Servant**  
    <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901021448452321300/step_7_final.png">  
 
-8. You will be spawned in the Club Colony Spawn Area. Explore the place a bit and find **Section I**  
+9. You will be spawned in the Club Colony Spawn Area. Explore the place a bit and find **Section I**  
    <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901024215812157460/2021-10-22_13.56.18.png">  
 
-9. Enter **Section I** and click on the "Non-existent" Player to start your survival journey.  
+10. Enter **Section I** and click on the "Non-existent" Player to start your survival journey.  
    <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901024253531521054/2021-10-22_13.57.16.png"> 
