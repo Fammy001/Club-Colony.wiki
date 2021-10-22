@@ -7,7 +7,7 @@ Club Colony focuses on the gameplay much more than anything any level of staff d
 # What are the features in SMP?
 There are alot of features and many more to come some of the main features are listed below:-
 * Custom generated terrian and structures
-* [Discord](https://discord.gg/YG6mw38n2k) linked which has alot features that help you to manage your account from [Discord](https://discord.gg/YG6mw38n2k) but first link your [Discord](https://discord.gg/YG6mw38n2k) else those features will not available for you
+* Discord linked which has alot features that help you to manage your account from discord but first [link your discord](https://github.com/Fammy001/Club-Colony/wiki/Commands#discord-link) else those features will not available for you
 * Crates (more comming soon)
 * Leveled mobs upto 100 levels of all hostile mobs which also gives you money on killing
 * Daily and hourly bonuses
