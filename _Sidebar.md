@@ -4,3 +4,7 @@
 * [What is this club colony smp](https://github.com/Fammy001/Club-Colony/wiki/Server-info#what-is-club-colony-smp)
 * [Why do you play in club colony smp](https://github.com/Fammy001/Club-Colony/wiki/Server-info#why-do-you-play-in-club-colony)
 * [What are the features in SMP?](https://github.com/Fammy001/Club-Colony/wiki/Server-info#what-are-the-features-in-smp)
+
+## [Ranks & Perks](https://github.com/Fammy001/Club-Colony/wiki/Ranks)
+
+## [Commands](https://github.com/Fammy001/Club-Colony/wiki/Commands)
