@@ -6,5 +6,7 @@
 * [What are the features in SMP?](https://github.com/Fammy001/Club-Colony/wiki/Server-info#what-are-the-features-in-smp)
 
 ## [Ranks & Perks](https://github.com/Fammy001/Club-Colony/wiki/Ranks)
+* [Free Ranks](https://github.com/Fammy001/Club-Colony/wiki/Ranks#free-ranks)
+* [Paid Ranks](https://github.com/Fammy001/Club-Colony/wiki/Ranks#paid-ranks)
 
 ## [Commands](https://github.com/Fammy001/Club-Colony/wiki/Commands)
