@@ -22,4 +22,4 @@ There are alot of features and many more to come some of the main features are l
 1. Open minecraft
 2. Click on multiplayer <img align="center" width="500" src="https://cdn.discordapp.com/attachments/839686116654448664/900936807624097842/unknown.png">
 3. Then click on Add server <img align="center" width="500" src="https://cdn.discordapp.com/attachments/839686116654448664/900938766825435136/unknown.png">
-4. Copy this IP **play.clubcolony.in** and paste it in **Server Address** <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901010345261428766/step_4_final.png">
+4. Copy this IP: **play.clubcolony.in** and paste it in **Server Address** <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901010345261428766/step_4_final.png">
