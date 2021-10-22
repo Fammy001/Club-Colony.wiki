@@ -9,10 +9,3 @@ What you want to know about?
 
 [Commands](https://github.com/Fammy001/Club-Colony/wiki/Commands)
 
-Crates?
-
-Colony?
-
-Server info?
-
-
