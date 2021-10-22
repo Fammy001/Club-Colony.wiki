@@ -20,12 +20,19 @@ There are alot of features and many more to come some of the main features are l
 # How to join SMP?
 ### Java edition
 1. Open minecraft
-2. Click on multiplayer <img align="center" width="500" src="https://cdn.discordapp.com/attachments/839686116654448664/900936807624097842/unknown.png">
-3. Then click on Add server <img align="center" width="500" src="https://cdn.discordapp.com/attachments/839686116654448664/900938766825435136/unknown.png">
-4. Copy this IP: **play.clubcolony.in** and paste it in **Server Address** <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901010345261428766/step_4_final.png">
-5. When you join the server , open the chat (by clicking **T**) and type /discord link <img align="centre" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901017405248118784/step_5.PNG">
+2. Click on multiplayer  
+   <img align="center" width="500" src="https://cdn.discordapp.com/attachments/839686116654448664/900936807624097842/unknown.png">
+3. Then click on Add server   
+    <img align="center" width="500" src="https://cdn.discordapp.com/attachments/839686116654448664/900938766825435136/unknown.png">
+
+4. Copy this IP: **play.clubcolony.in** and paste it in **Server Address**   
+    <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901010345261428766/step_4_final.png">
+
+5. When you join the server , open the chat (by clicking **T**) and type /discord link   
+    <img align="centre" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901017405248118784/step_5.PNG">
+
 6. You will get a 4-digit code. Copy it.  
- <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901017706747281409/step_6.PNG">  
+   <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901017706747281409/step_6.PNG">  
 
 7. Open the Club Colony Discord Server and DM these 4-digit codes to the bot **MC Servant**  
- <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901021448452321300/step_7_final.png">
+   <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901021448452321300/step_7_final.png">
