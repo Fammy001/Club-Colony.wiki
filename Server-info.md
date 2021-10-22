@@ -1,0 +1,18 @@
+# What is club colony SMP?
+Club colony is a minecraft smp (survival multiplayer) server that is well maintain + some thing new every time. We offer a lag free server with best possible survival gameplay experience.
+
+# Why do you play in Club Colony?
+Club Colony focuses on the gameplay much more than anything any level of staff don't have creative so that they can't spoil the vanilla fell of the game. We are also not a full vanilla server we do have plugins but not that which completely spoil the vanilla feeling. Its also not an anarchy server it have rules and rule breakers are punished either by giving them tempban's or reseting there money or Inventory. We listen to our players thats why we also have long beta testing season in that all player can report the bugs in server and help owner to fix as quick as possible. We also implement features that are on public demand (sometimes not).
+
+# What are the features in SMP?
+There are alot of features and many more to come some of the main features are listed below:-
+* Custom generated terrian and structures
+* Discord linked which has alot features that help you to manage your account from discord but first link your discord else those features will not available for you
+* Crates (more comming soon)
+* Leveled mobs upto 100 levels of all hostile mobs which also gives you money on killing
+* Daily and hourly bonuses
+* Cracked support
+* Java + Bedrock (phone) cross-play support
+* All version support (join from any version of Minecraft)
+* Regular events & Giveaways on discord
+* Paid ranks too which is direct support to the server
