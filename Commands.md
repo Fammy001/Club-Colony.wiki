@@ -150,6 +150,12 @@ Send a teleport request to a player to come at you
 ### Ranks Perks
 * All rank have access to it
 
+# /trade <playername>
+Private trade with a player with a GUI, usefull when you want to give item to other player but there are alot people nearby
+
+### Ranks Perks
+* All rank have access to this command
+
 # /trapped
 If you stuck or trapped in someone else build use this command and it will teleport you outside of that claimed area
 
