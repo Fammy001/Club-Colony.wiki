@@ -25,11 +25,41 @@ Open auction house for you where you can buy stuff
 ### Ranks Perks
 * All ranks have access to it
 
+# /ah search <item name>
+Search and show the item present in auction or not
+
+### Ranks perks
+* Member & above are allowed to do this
+
 # /ah sell <price>
 Sells the item in-hand in auction house
 
 ### Ranks Perks
 * All ranks have access to it
+
+# /ah selling
+View the item that you are selling
+
+### Rank perks
+* Member & above are allowed
+
+# /ah sold
+View the items you have sold recently
+
+### Rank Perks
+* Member & above are allowed to do
+
+# /ah expired
+View your all expired item to claim them again (item which are not sold under 7 days are expired)
+
+### Rank Perks
+* All ranks are allowed
+
+# /ah return
+Claim all your expired/canceled items from auction house
+
+### Rank Perks
+* All ranks are allowed 
 
 # /back
 Teleports you the your previous location
