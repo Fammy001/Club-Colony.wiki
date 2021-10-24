@@ -19,6 +19,18 @@ Make you afk (away from keyboard)
 * Grandparent & vip's get auto afk after 5 min of inactive
 * VIP's can also set set afk message
 
+# /ah
+Open auction house for you where you can buy stuff
+
+### Ranks Perks
+* All ranks have access to it
+
+# /ah sell <price>
+Sells the item in-hand in auction house
+
+### Ranks Perks
+* All ranks have access to it
+
 # /back
 Teleports you the your previous location
 
