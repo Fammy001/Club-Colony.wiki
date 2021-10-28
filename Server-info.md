@@ -46,3 +46,9 @@ There are alot of features and many more to come some of the main features are l
 
 10. Enter **Section I** and click on the "Non-existent" Player to start your survival journey.  
      <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901024253531521054/2021-10-22_13.57.16.png"> 
+
+### Bedrock
+1.Open Minecraft
+  
+2.Click on **Play**  
+<img align="center" width="500" src="https://cdn.discordapp.com/attachments/854951918920925194/903164960329326592/step1.jpg">  
