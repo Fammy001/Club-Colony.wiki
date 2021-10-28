@@ -48,7 +48,32 @@ There are alot of features and many more to come some of the main features are l
      <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901024253531521054/2021-10-22_13.57.16.png"> 
 
 ### Bedrock
-1.Open Minecraft
+  1.Open Minecraft
   
-2.Click on **Play**  
-<img align="center" width="500" src="https://cdn.discordapp.com/attachments/854951918920925194/903164960329326592/step1.jpg">  
+ 2.Click on **Play**  
+   <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854951918920925194/903164960329326592/step1.jpg">  
+
+3.Click on the option **Servers**  
+<img align="center" width="500" src="https://cdn.discordapp.com/attachments/569492170298490881/903166620162195486/step2.jpg">  
+
+4.Click on **Add Server**  
+<img align="center" width="500" src="https://cdn.discordapp.com/attachments/569492170298490881/903167664510357504/step3.jpg">  
+
+5.Type the ip which is **play.clubcolony.in** and the port **26005**  
+<img align="center" width="500" src="https://cdn.discordapp.com/attachments/886449759001387019/903158694932525106/Screenshot_2021-10-28-11-13-54-93_5c8300b655012b1930f2e0a7b81bf6a9.jpg">  
+
+6.After entering the minecraft server type /register **password** to create your own personal password for your account.  
+<img align="center" width="500" src="https://cdn.discordapp.com/attachments/886449759001387019/903158694714425364/Screenshot_2021-10-28-11-18-17-44_5c8300b655012b1930f2e0a7b81bf6a9.jpg">   
+
+7.Now type **/discord link** to link your Minecraft account to our discord server.  
+<img align="center" width="500" src="https://cdn.discordapp.com/attachments/886449759001387019/903158694445977600/Screenshot_2021-10-28-11-18-39-00_5c8300b655012b1930f2e0a7b81bf6a9.jpg">  
+
+8.You will get a 4-digit code in the chat. Remember that code.  
+ <img align="center" width="500" src="https://cdn.discordapp.com/attachments/569492170298490881/903171091768442900/step8.jpg">  
+
+9.DM this code to the bot **MC Servant** on our discord server.  
+<img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901021448452321300/step_7_final.png">  
+
+10.Now look around the spawn island and find this "Non-Existent" player and click on it to start your survival journey.  
+<img align="center" width="500" src="https://cdn.discordapp.com/attachments/886449759001387019/903159427480317972/Screenshot_2021-10-28-11-22-54-51_5c8300b655012b1930f2e0a7b81bf6a9.jpg">  
+  
