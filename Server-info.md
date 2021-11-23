@@ -1,23 +1,23 @@
-# What is club colony SMP?
-Club colony is a minecraft smp (survival multiplayer) server that is well maintain + some thing new every time. We offer a lag free server with best possible survival gameplay experience.
+# What is Club Colony SMP?
+Club colony is a Minecraft SMP (survival multiplayer) server that is well maintained and we introduce some thing new every time. We offer a lag free server with best possible survival gameplay experience.
 
-# Why do you play in Club Colony?
-Club Colony focuses on the gameplay much more than anything any level of staff don't have creative so that they can't spoil the vanilla fell of the game. We are also not a full vanilla server we do have plugins but not that which completely spoil the vanilla feeling. Its also not an anarchy server it have rules and rule breakers are punished either by giving them tempban's or reseting there money or Inventory. We listen to our players thats why we also have long beta testing season in that all player can report the bugs in server and help owner to fix as quick as possible. We also implement features that are on public demand (sometimes not).
+# Why to you play in Club Colony?
+Club Colony focuses on the gameplay much more than anything. Any level of staff doesn't have creative so that they can't spoil the vanilla feel of the game. We are also not a full vanilla server, we do have plugins but not that which completely spoil the vanilla feeling. Its also not an anarchy server. We have rules and rule breakers are punished either by giving them tempban's or reseting there money or Inventory. We listen to our players and thats the reason we also have a long beta testing season in which all players can report the bugs(if any) in the server and help the owner to fix it as soon as possible. We also implement features that are on public demand (sometimes not).
 
-# What are the features in SMP?
-There are alot of features and many more to come some of the main features are listed below:-
-* Custom generated terrian and structures
-* Discord linked which has alot features that help you to manage your account from discord but first [link your discord](https://github.com/Fammy001/Club-Colony/wiki/Commands#discord-link) else those features will not available for you
-* Crates (more comming soon)
-* Leveled mobs upto 100 levels of all hostile mobs which also gives you money on killing
-* Daily and hourly bonuses
-* Cracked support
-* Java + Bedrock (phone) cross-play support
-* All version support (join from any version of Minecraft)
+# What are the features of Club Colony SMP?
+There are a lot of features and many more are to come. Some of the main features are listed below:-
+* Custom generated terrain and structures
+* Players cab get their Discord linked which in turn has a lot of features that helps you to manage your account from discord but first [link your discord](https://github.com/Fammy001/Club-Colony/wiki/Commands#discord-link) or else these features will not be available for you.
+* Crates (more coming soon)
+* All hostile mobs have a level which means a mob can range from level 1 to level 100. By killing these mobs you will have a good chance of earning some money( which solely depends on the level of the mob)
+* Daily and hourly bonuses.
+* Cracked support.
+* Java + Bedrock (phone) cross-play supported.
+* All version supported (join from any version of Minecraft)
 * Regular events & Giveaways on [Discord](https://discord.gg/YG6mw38n2k)
-* Paid ranks too which is direct support to the server
+* We also have paid ranks which help us in funding the server directly.
 
-# How to join SMP (Java Edition)
+# How to join Club Colony SMP? (Java Edition)
 1. Open minecraft
 2. Click on multiplayer  
    <img align="center" width="500" src="https://cdn.discordapp.com/attachments/839686116654448664/900936807624097842/unknown.png">
