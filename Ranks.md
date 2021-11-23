@@ -4,25 +4,64 @@ There are free as well as paid ranks to buy paid ranks join [Discord](https://di
 ## Free ranks
 Players can get these ranks by levelling up on discord (by staying active in chat)
 Currently there are 8 free ranks which you can get, those are:-
-1) Player- Players get this rank as soon as they join the server. This is a default rank which basically has no major significance.
-2) Member- Players get this rank after linking their Minecraft account to our Discord server. 
-3) Newbie- Players get this rank when they reach **level 5** on Discord.
-4) Child-  Players get this rank when they reach **level 10** on Discord.
-5) Teen-   Players get this rank when they reach **level 15** on Discord.
-6) Adult-  Players get this rank when they reach **level 20** on Discord.
-7) Adult II-Players get this rank when they reach **level 25** on Discord.
-8) Parent- Players get this rank when they reach **level 30** on Discord.
-9) Parent II-Players get this rank when they reach **level 35** on Discord.  
-10) Grandparent-Players get this rank when they reach **level 40** on Discord.  
-11) God-    Players get this rank when they reach **level 50** on Discord.  
-12) Universe-Players get this rank when they reach **level 60** on Discord.
+1) ***Player***- Players get this rank as soon as they join the server. This is a default rank which basically has no major significance.
+2) ***Member***- Players get this rank after linking their Minecraft account to our Discord server. 
+3) ***Newbie***- Players get this rank when they reach **level 5** on Discord.
+4) ***Child***-  Players get this rank when they reach **level 10** on Discord.
+5) ***Teen***-   Players get this rank when they reach **level 15** on Discord.
+6) ***Adult***-  Players get this rank when they reach **level 20** on Discord.
+7) ***Adult II***-Players get this rank when they reach **level 25** on Discord.
+8) ***Parent***- Players get this rank when they reach **level 30** on Discord.
+9) ***Parent II***-Players get this rank when they reach **level 35** on Discord.  
+10) ***Grandparent***-Players get this rank when they reach **level 40** on Discord.  
+11) ***God***-    Players get this rank when they reach **level 50** on Discord.  
+12) ***Universe***-Players get this rank when they reach **level 60** on Discord.
 ## Paid Ranks
 
 There are 3 paid ranks too which helps the server directly, those are:-
-1) VIP  
-  
-2) VIP+
-3) VIP++
-
-There are more ranks which can not be obtain easily those are youtuber, builder, staff, staff+, manager and there is 1 rank which is impossible to get and that is _Owner (only for fammy001)_
-
+### 1) VIP  
+  * Prize:- ₹70
+  * Instantly credited with 100k money.
+  * Access to various custom commands such as /heal, /repair,
+  * Players can have a set home of upto 5.
+  * Players get 10k claimblocks.
+### 2) VIP+  
+  * Prize:- ₹175
+  * Instantly credited with 250k money.
+  * Access to various commands such as /heal, /repair,/vanish and /fly
+  * Players can have a sethome of upto 8.
+  * Mods will be able to see your inventory but wont be able to modify it.
+  * Players get 25k claimblocks.
+### 3) VIP++
+  * Prize:- ₹350
+  * Instantly credited with 500k money.
+  * Access to various commands such as /heal, /repair,/vanish and /fly
+  * Fly mode is enabled automatically when you join the game.
+  * Players can have a sethome of upto 10.
+  * Mods can neither see nor modify the inventory.
+  * Players will get 50k claimblocks.
+## Other Ranks  
+There are more ranks which can not be obtained easily. Those are:-
+### Youtuber
+  * Required parameters:- (i)Only if they have more than 200 subscribers (ii) Make atleast 3 videos or live streams on Club Colony SMP.
+  * Access to ping all the members of the server to notify them if you are streaming.
+  * Access to /kick, /tempban commands ingame
+### Builder
+  * Required parameters:- Submit your builds at the end of the season for review and you might be selected if your builds are good enough.
+  * Access to /fly command.
+### Staff Level-1
+  * Fill up a form which might be out anytime and the Managers will select the eligible candidates.
+  * Access to /kick, /tempban, /ban, /mute commands ingame.
+  * Access to warn people for breaking rules by using **.warn** command.
+### Staff Level-2
+  * Can be obtained only if you prove ourselves trustworthy to the Managers and the Owner.
+  * Access to /kick, /tempban, /ban, /banip, /mute, /ignoreclaims, /vanish commands ingame.
+  * Access to warn people for breaking rules by using **.warn** command and also to tempban a player from the discord server after receiving 10 warns.
+  * Can ban players from the discord server for breaking major rules.
+### Manager
+  * Can only be obtained after proving yourselves worthy and after a lot of hardwork for a long amount of time.
+  * Includes all the powers of Staff Level-2
+  * Can allot various roles to people and can also reset other's levels on Discord.
+  * Access to add or remove bots from the server.
+  * Can conduct various giveaways on the server.
+  * Responsible for appointing new staff members and also their promotion.
