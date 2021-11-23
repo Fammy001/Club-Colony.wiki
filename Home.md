@@ -1,5 +1,6 @@
 Welcome to the Club-Colony wiki!
-
+  
+<img align="center" width="700" src="https://media.discordapp.net/attachments/848010649274810438/867595738040893480/standard_2.gif">  
 
 What you want to know about?
 
