@@ -10,4 +10,5 @@
 * [Free Ranks](https://github.com/Fammy001/Club-Colony/wiki/Ranks#free-ranks)
 * [Paid Ranks](https://github.com/Fammy001/Club-Colony/wiki/Ranks#paid-ranks)
 * [Other Ranks](https://github.com/Fammy001/Club-Colony/wiki/Ranks#other-ranks)
-## [Commands](https://github.com/Fammy001/Club-Colony/wiki/Commands)
+## [Commands](https://github.com/Fammy001/Club-Colony/wiki/Commands)  
+## [Shop and Crates](https://github.com/Fammy001/Club-Colony/wiki/Shop-and-Crates)
