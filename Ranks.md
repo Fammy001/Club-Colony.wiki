@@ -24,14 +24,12 @@ There are 3 paid ranks too which helps the server directly, those are:-
   * Instantly credited with 100k money.
   * Access to various custom commands such as /heal, /repairand /shop.
   * Players can have a set home of upto 5.
-  * Players get 10k claimblocks.
 ### 2) VIP+  
   * Prize:- ₹175
   * Instantly credited with 250k money.
   * Access to various commands such as /heal, /repair,/vanish,/shop and /fly
   * Players can have a sethome of upto 8.
   * Mods will be able to see your inventory but wont be able to modify it.
-  * Players get 25k claimblocks.
 ### 3) VIP++
   * Prize:- ₹350
   * Instantly credited with 500k money.
@@ -39,11 +37,10 @@ There are 3 paid ranks too which helps the server directly, those are:-
   * Fly mode is enabled automatically when you join the game.
   * Players can have a sethome of upto 10.
   * Mods can neither see nor modify the inventory.
-  * Players will get 50k claimblocks.
 ## Other Ranks  
 There are more ranks which can not be obtained easily. Those are:-
 ### Youtuber
-  * Required parameters:- (i)Only if they have more than 200 subscribers (ii) Make atleast 3 videos or live streams on Club Colony SMP.
+  * Required parameters:- (i)Only if they have more than 500 subscribers (ii) Make atleast 3 videos or live streams on Club Colony SMP.
   * Access to ping all the members of the server to notify them if you are streaming.
   * Access to /kick, /tempban commands ingame
 ### Builder
