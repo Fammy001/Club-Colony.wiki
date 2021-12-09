@@ -27,7 +27,7 @@ There are a total of 12 spawners of overworld mobs available. They are:-
 * Sheep  
 # Nether Spawners
 There are a total of 5 spawners of nether mobs available. They are:-
-* Zombified piglin <img align="right" width="300" src="https://cdn.discordapp.com/attachments/854007016962654230/912948685627875328/nether.png">
+* Zombified pigmen <img align="right" width="300" src="https://cdn.discordapp.com/attachments/854007016962654230/912948685627875328/nether.png">
 * Piglin
 * Magma cube
 * Blaze
