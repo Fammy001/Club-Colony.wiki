@@ -12,3 +12,4 @@
 * [Other Ranks](https://github.com/Fammy001/Club-Colony/wiki/Ranks#other-ranks)
 ## [Commands](https://github.com/Fammy001/Club-Colony/wiki/Commands)  
 ## [Shop and Crates](https://github.com/Fammy001/Club-Colony/wiki/Shop-and-Crates)
+## [Auctionhouse](https://github.com/Fammy001/Club-Colony/wiki/Auctionhouse)
