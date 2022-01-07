@@ -20,18 +20,18 @@ Currently there are 8 free ranks which you can get, those are:-
 
 There are 3 paid ranks too which helps the server directly, those are:-
 ### 1) VIP  
-  * Prize:- ₹70
+  * Prize:- ₹100
   * Instantly credited with 100k money.
   * Access to various custom commands such as /heal, /repairand /shop.
   * Players can have a set home of upto 5.
 ### 2) VIP+  
-  * Prize:- ₹175
+  * Prize:- ₹250
   * Instantly credited with 250k money.
   * Access to various commands such as /heal, /repair,/vanish,/shop and /fly
   * Players can have a sethome of upto 8.
   * Mods will be able to see your inventory but wont be able to modify it.
 ### 3) VIP++
-  * Prize:- ₹350
+  * Prize:- ₹500
   * Instantly credited with 500k money.
   * Access to various commands such as /heal, /repair,/vanish,/shop and /fly
   * Fly mode is enabled automatically when you join the game.
