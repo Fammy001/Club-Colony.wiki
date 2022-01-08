@@ -1,4 +1,4 @@
-The home command has many utilities. By typing /home you can teleport back to your home in a instant.
+The home command has many utilities. By typing /home you can teleport back to your home in an instant.
 ### How to setup a home?
 Go to the place you want to set your home as. Then type /sethome (name of the home). If you don't give a name for your home it will be set as just **Home**.
 ### How to setup multiple homes?
