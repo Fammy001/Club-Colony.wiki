@@ -41,10 +41,10 @@ There are a lot of features and many more are to come. Some of the main features
    <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901021448452321300/step_7_final.png">  
 
 9. You will be spawned in the Club Colony Spawn Area. Explore the place a bit and find **Section I**  
-   <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901024215812157460/2021-10-22_13.56.18.png">  
+   <img align="center" width="500" src="https://cdn.discordapp.com/attachments/927887912069136384/931939516565053500/2022-01-15_21.23.55.png">  
 
 10. Enter **Section I** and click on the "Non-existent" Player to start your survival journey.  
-     <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901024253531521054/2021-10-22_13.57.16.png"> 
+     <img align="center" width="500" src="https://cdn.discordapp.com/attachments/927887912069136384/931939930316353576/2022-01-15_21.26.08.png"> 
 
 # How to join server (Bedrock/pocket edition)
   1.Open Minecraft
