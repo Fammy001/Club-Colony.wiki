@@ -74,5 +74,5 @@ There are a lot of features and many more are to come. Some of the main features
 <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901021448452321300/step_7_final.png">  
 
 10.Now look around the spawn island and find this "Non-Existent" player and click on it to start your survival journey.  
-<img align="center" width="500" src="https://cdn.discordapp.com/attachments/886449759001387019/903159427480317972/Screenshot_2021-10-28-11-22-54-51_5c8300b655012b1930f2e0a7b81bf6a9.jpg">  
+<img align="center" width="500" src="https://cdn.discordapp.com/attachments/927887912069136384/931939930316353576/2022-01-15_21.26.08.png">  
   
