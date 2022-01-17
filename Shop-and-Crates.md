@@ -1,5 +1,6 @@
+# SPAWNER SHOP  
 There are a vide range of spawners available to the players which can bought by paying money ingame.
-# How to buy a spawner?
+## How to buy a spawner?
 * Go to spawn by typing /spawn <img align="right" width="350" src="https://cdn.discordapp.com/attachments/927887912069136384/931940898596585582/2022-01-15_21.29.37.png">
 * Look around the spawn and find **JHON**.
 * Click on the NPC shown in the right.  
@@ -11,7 +12,7 @@ There are a vide range of spawners available to the players which can bought by 
   
   
 There are three types of spawners available which are:-
-# Overworld Spawners
+## Overworld Spawners
 There are a total of 12 spawners of overworld mobs available. They are:-
 * Chicken <img align="right" width="300" src="https://cdn.discordapp.com/attachments/854007016962654230/912946348804956180/Overspawner1.png">
 * Cow
@@ -25,15 +26,42 @@ There are a total of 12 spawners of overworld mobs available. They are:-
 * Skeleton
 * Guardian
 * Sheep  
-# Nether Spawners
+## Nether Spawners
 There are a total of 5 spawners of nether mobs available. They are:-
 * Zombified pigmen <img align="right" width="300" src="https://cdn.discordapp.com/attachments/854007016962654230/912948685627875328/nether.png">
 * Piglin
 * Magma cube
 * Blaze
 * Wither skeleton
-# End spawners
+## End spawners
 There are a total of 2 spawners of end mobs available. They are:-
 * Shulker
-* Enderman
+* Enderman  
+  
+  
+# THE MEAT SHOP
+In this shop you can sell raw and cooked meat at reasonable price .<img align="right" width="300" src="https://cdn.discordapp.com/attachments/927887912069136384/932630803345719366/2022-01-17_19.11.05.png">  
+So, if you have some extra meat lying around in your automatic farms come to the spawn and find **Kevin** . He will buy all your meat at a reasonable price.  
+ The prices of some stuff are as follows:-  
+* 32 pieces of all meat except rabbit can be sold for $50 and cooked ones can be sold for $100.  
+* Half a stack of raw rabbit can be sold for $75 whereas cooked one can be sold for $150.  
+
+# THE FOOD SHOP  
+In this shop you can sell almost every food related stuff at a reasonable price. <img align="right" width="350" src="https://cdn.discordapp.com/attachments/910941884497686530/932636407967645776/2022-01-17_19.33.42.png">  
+All you have to do is go to spawn and find sam who buys all the following stuff.  
+* One stack of all seeds can be sold for $10.
+* One stack of vegetables such as wheat, potato, carrot, glow berries, sweet berries and beetroots for $25.
+* One stack of fruits such as pumpkins and watermelons for $40 and apples for $50.
+* You can many other food stuff.  
+  
+# THE POTION SHOP  
+In this shop you can sell all the stuff required for making potions here . <img align="right" width="350" src="https://cdn.discordapp.com/attachments/910941884497686530/932638640067194900/2022-01-17_19.42.24.png">  
+You can sell stuff for the following prices here:-  
+* One stack of nether warts for $75.  
+* One stack of Redstone dust and Glowstone dust for $30.  
+* One stack of sugar for $25.  
+* One stack of Blaze powder for $50.  
+
+
+
 
