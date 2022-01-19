@@ -47,7 +47,7 @@ So, if you have some extra meat lying around in your automatic farms come to the
 * Half a stack of raw rabbit can be sold for $75 whereas cooked one can be sold for $150.  
 
 # THE FOOD SHOP  
-In this shop you can sell almost every food related stuff at a reasonable price. <img align="right" width="350" src="https://cdn.discordapp.com/attachments/910941884497686530/932636407967645776/2022-01-17_19.33.42.png">  
+In this shop you can sell almost every food related stuff at a reasonable price. <img align="right" width="350" src="https://cdn.discordapp.com/attachments/927887912069136384/933370550863155210/2022-01-19_20.10.38.png">  
 All you have to do is go to spawn and find sam who buys all the following stuff.  
 * One stack of all seeds can be sold for $10.
 * One stack of vegetables such as wheat, potato, carrot, glow berries, sweet berries and beetroots for $25.
@@ -55,12 +55,19 @@ All you have to do is go to spawn and find sam who buys all the following stuff.
 * You can many other food stuff.  
   
 # THE POTION SHOP  
-In this shop you can sell all the stuff required for making potions here . <img align="right" width="350" src="https://cdn.discordapp.com/attachments/910941884497686530/932638640067194900/2022-01-17_19.42.24.png">  
+In this shop you can sell all the stuff required for making potions here . <img align="right" width="350" src="https://cdn.discordapp.com/attachments/927887912069136384/933370155189284904/2022-01-19_20.09.04.png">  
 You can sell stuff for the following prices here:-  
 * One stack of nether warts for $75.  
 * One stack of Redstone dust and Glowstone dust for $30.  
 * One stack of sugar for $25.  
-* One stack of Blaze powder for $50.  
+* One stack of Blaze powder for $50.    
+  
+# THE DAILY REWARDS SHOP  
+ In this shop you can claim daily ingame money based on your ranks. <img align="right" width="350" src="https://cdn.discordapp.com/attachments/927887912069136384/933371300322344990/2022-01-19_18.40.20.png">  
+ To claim your daily reward go spawn and start walking towards the docks. After descending down the stairs turn back and go to the storage room where you will find **Nick**.   
+The various daily rewards along with their ranks are:-  
+* Member:-$1000  
+* 
 
 
 
