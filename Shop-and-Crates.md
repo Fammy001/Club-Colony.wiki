@@ -67,8 +67,16 @@ You can sell stuff for the following prices here:-
  To claim your daily reward go spawn and start walking towards the docks. After descending down the stairs turn back and go to the storage room where you will find **Nick**.   
 The various daily rewards along with their ranks are:-  
 * Member:-$1000  
-* 
-
+* Newbie:-$100  
+* Child:-$150  
+* Teen:-$200  
+* Adult:-$250  
+* Parent:-$300  
+* Grandparent:-$350  
+* VIP:-$500  
+* VIP+:-$750  
+* VIP++:-$1000  
+* Staff:-$1000
 
 
 
