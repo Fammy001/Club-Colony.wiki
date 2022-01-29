@@ -122,7 +122,10 @@ Teleport you back to home
 Tired of someone msg in server? don't want to see annoy people in chat? Use this commands to hide those players chat who annoy you
 
 ### Ranks Perks
-* All player have access to this command
+* All player have access to this command  
+
+# /mobshop  
+This command allows you to spawn a villager or a zombie in the place you are standing making it easier for you to make a trading hall or any other farm very easily. The cost to spawn a villager is $10,000 and that of a zombie is $2,000.  
 
 # /msg <playername>
 Send a private message to a player
@@ -243,7 +246,8 @@ Vanishes you from the server but you will still be able to play. Other players c
 Teleport you to pvp area of our server
 
 ### Ranks Perks
-* All rank have access to it
+* All rank have access to it  
 
-
+   
+  
 If you know any command this is not listed here please make a ticket on your [Discord Server ](https://discord.gg/YG6mw38n2k)or dm the owner we will list it here
