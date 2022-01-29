@@ -144,17 +144,25 @@ Repair the tool/armor in your hand. This command has 6 hour cooldown on it
 * Only VIP's have access to this command
 
 # /sethome
-Set your home you can later teleport to that home by using "/home" command. High ranks can also set multiple homes by giving there home a name type "/home <name>" to set a different home then to go to that home type "/home <home name>"
-
-### Ranks Perks
-* All players have access to this command
-* Players can set 1 home
-* Member default home is there is bed
-* Teen can set 2 homes
-* Parents can set 3 homes
-* VIP can set 5 homes
-* VIP+ can set 8 homes
-* VIP++ can set 10 homes
+The home command has many utilities. By typing /home you can teleport back to your home in an instant.
+### How to setup a home?
+Go to the place you want to set your home as. Then type /sethome (name of the home). If you don't give a name for your home it will be set as just **Home**.
+### How to setup multiple homes?
+You would want to setup multiple homes so that you can teleport to your places of utility across the SMP . To setup a new home just type /sethome (name of the home). Now to teleport to this home you have to type **/home (name of the home)**.
+### How many homes can you setup?
+The number of homes a player can setup depends on their rank in our discord server. The number of homes and their corresponding ranks is as follows:- 
+ 
+**Player**:- 1 home  
+**Child**:- 2 homes  
+**Adult**:- 3 homes  
+**Grandparent**:- 4 homes  
+**Booster**:- 5 homes  
+**VIP**:- 10 homes  
+**VIP+**:- 20 homes  
+**VIP++**:- Unlimited     
+  
+### How to delete a home?
+Just type /delhome (name of the home) and your home will be deleted.
 
 # /shop
 Open a shop menu anywhere 
