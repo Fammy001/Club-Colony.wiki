@@ -16,5 +16,7 @@
 * [The Meat Shop](https://github.com/Fammy001/Club-Colony/wiki/Shop-and-Crates#THE-MEAT-SHOP)  
 * [The Food Shop](https://github.com/Fammy001/Club-Colony/wiki/Shop-and-Crates#THE-FOOD-SHOP)  
 * [The Potion Shop](https://github.com/Fammy001/Club-Colony/wiki/Shop-and-Crates#THE-POTION-SHOP)  
-* [The Daily Rewards Shop](https://github.com/Fammy001/Club-Colony/wiki/Shop-and-Crates#THE-DAILY-REWARDS-SHOP)
+* [The Daily Rewards Shop](https://github.com/Fammy001/Club-Colony/wiki/Shop-and-Crates#THE-DAILY-REWARDS-SHOP)  
+* [The XP Shop](https://github.com/Fammy001/Club-Colony/wiki/Shop-and-Crates#THE-XP-SHOP)  
+* [The OP Potions Shop](https://github.com/Fammy001/Club-Colony/wiki/Shop-and-Crates#THE-OP-POTIONS-SHOP)
 ## [Auctionhouse](https://github.com/Fammy001/Club-Colony/wiki/Auctionhouse)  
