@@ -80,12 +80,12 @@ The various daily rewards along with their ranks are:-
 * Manager:- $20,000  
 
 # THE XP SHOP  
-You can access this shop by finding **Ryler** who lives on the mountains in the spawn. Through this shop a player can sell their xp and gain money. You can also buy xp from this shop. The money involved in this is as follows:- <img align="right" width="350" src="https://cdn.discordapp.com/attachments/910941884497686530/937036721525235825/2022-01-29_22.58.30.png"> 
-**Rates for selling the XP**  
+You can access this shop by finding **Ryler** who lives on the mountains in the spawn. Through this shop a player can sell their xp and gain money. You can also buy xp from this shop. The money involved in this is as follows:- <img align="right" width="350" src="https://cdn.discordapp.com/attachments/910941884497686530/937036721525235825/2022-01-29_22.58.30.png">   
+### Rates for selling the XP  
 * Get $100 by selling 10 XP  
 * Get $500 by selling 20 XP  
 * Get $1000 by selling 30 XP  
-**Rates for buying XP**  
+### Rates for buying the XP  
 * Buy 10 XP for $500  
 * Buy 20 XP for $750  
 * Buy 30 XP for $1,500  
