@@ -90,6 +90,60 @@ You can access this shop by finding **Ryler** who lives on the mountains in the 
 * Buy 20 XP for $750  
 * Buy 30 XP for $1,500  
 
+# THE OP POTIONS SHOP  
+You can access this shop by finding **Devin** who lives near the foot of the mountains in the spawn . This shop gives you custom potions which can be used for different purposes. The potion details along with their purpose is as follows:- <img align="right" width="350" src="https://cdn.discordapp.com/attachments/910941884497686530/937314079826116618/2022-01-30_17.18.44.png">  
+### Battle Potions  
+* Battle Potion I : Price-$5,000  
+Resistance I (5:00)  
+Fire Resistance I (5:00)  
+Strength I (5:00)  
+Regeneration I (1:00)  
+Absorption II (5:00)  
+* Battle Potion II : Price-$10,000  
+Resistance II (5:00)  
+Fire Resistance II (5:00)  <img align="right" width="400" src="https://cdn.discordapp.com/attachments/910941884497686530/937319656279121960/Battle.png"> 
+Strength II (5:00)  
+Regeneration II (1:00)  
+Absorption IV (5:00)  
+* Battle Potion III : Price-$15,000  
+Resistance III (5:00)  
+Fire Resistance III (5:00)  
+Strength III (5:00)  
+Regeneration III (1:00)  
+Absorption VI (5:00)  
+
+### Mining Potions 
+* Mining Potion I : Price-$5,000  
+Haste I (5:00)  <img align="right" width="400" src="https://cdn.discordapp.com/attachments/910941884497686530/937319604072611860/Mining.png"> 
+Fire Resistance I (5:00)  
+Water Breathing (5:00)  
+Luck II (5:00)  
+* Mining Potion II : Price-$10,000  
+Haste II (5:00)  
+Fire Resistance II (5:00)  
+Water Breathing (5:00)  
+Luck II (5:00)  
+* Mining Potion III : Price-$15,000  
+Haste III (5:00)  
+Fire Resistance III (5:00)  
+Water Breathing (5:00)  
+Luck III (5:00)  
+Speed III (1:00)  
+
+### OP Potions  
+* OP Potion I : Price-$5,000  
+Speed I (5:00)  
+Slow Falling I (5:00)<img align="right" width="400" src="https://cdn.discordapp.com/attachments/910941884497686530/937319684670378054/OP.png">   
+Jump Boost I (5:00)  
+* OP Potion II : Price-$10,000  
+Speed II (5:00)  
+Slow Falling II (5:00)  
+Jump Boost II (5:00)  
+* OP Potion III : Price-$15,000  
+Speed III (5:00)  
+Slow Falling III (5:00)  
+Jump Boost III (5:00)
+
 
 
 
