@@ -23,36 +23,41 @@ There are 3 paid ranks too which helps the server directly, those are:-
   * Prize:- ₹100
   * Instantly credited with 100k money.
   * Access to various custom commands such as /heal, /repairand /shop.
-  * Players can have a set home of upto 5.
+  * Players can have a set home of upto 10.
 ### 2) VIP+  
   * Prize:- ₹250
   * Instantly credited with 250k money.
   * Access to various commands such as /heal, /repair,/vanish,/shop and /fly
-  * Players can have a sethome of upto 8.
+  * Players can have a sethome of upto 20.
   * Mods will be able to see your inventory but wont be able to modify it.
 ### 3) VIP++
   * Prize:- ₹500
   * Instantly credited with 500k money.
   * Access to various commands such as /heal, /repair,/vanish,/shop and /fly
   * Fly mode is enabled automatically when you join the game.
-  * Players can have a sethome of upto 10.
+  * Players can have infinite amount of homes.
   * Mods can neither see nor modify the inventory.
 ## Other Ranks  
 There are more ranks which can not be obtained easily. Those are:-
 ### Youtuber
   * Required parameters:- (i)Only if they have more than 500 subscribers (ii) Make atleast 3 videos or live streams on Club Colony SMP.
   * Access to ping all the members of the server to notify them if you are streaming.
-  * Access to /kick, /tempban commands ingame
+  * Access to /kick, /tempban , /ban, /banip commands ingame
 ### Builder
   * Required parameters:- Submit your builds at the end of the season for review and you might be selected if your builds are good enough.
-  * Access to /fly command.
+  * Access to /fly command.  
+### Booster  
+  * Required parameters:- Boost our discord server with a minimum of one boost.  
+  * Access to /repair, /anvil, craft, /grindstone.  
+  * Can sethome at 5 different places.  
+  * Gets ingame money of $25,000 per boost.  
 ### Staff Level-1
   * Fill up a form which might be out anytime and the Managers will select the eligible candidates.
   * Access to /kick, /tempban, /ban, /mute commands ingame.
   * Access to warn people for breaking rules by using **.warn** command.
 ### Staff Level-2
   * Can be obtained only if you prove ourselves trustworthy to the Managers and the Owner.
-  * Access to /kick, /tempban, /ban, /banip, /mute, /ignoreclaims, /vanish commands ingame.
+  * Access to /kick, /tempban, /ban, /banip, /mute, /ignoreclaims, /vanish, /fly commands ingame.
   * Access to warn people for breaking rules by using **.warn** command and also to tempban a player from the discord server after receiving 10 warns.
   * Can ban players from the discord server for breaking major rules.
 ### Manager
