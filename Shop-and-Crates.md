@@ -142,7 +142,10 @@ Jump Boost II (5:00)
 * OP Potion III : Price-$15,000  
 Speed III (5:00)  
 Slow Falling III (5:00)  
-Jump Boost III (5:00)
+Jump Boost III (5:00)  
+
+# THE ENCHANTMENTS SHOP  
+  You can enchant any tools that you have by visiting **Andy** who lives at the base of the mountains in the spawn. All you need to do is to hold the tool in your right hand and apply the required enchantments to it. There are also higher levels of enchants which is not available in vanilla minecraft so be sure to go through all the enchantments offered by Andy carefully.<img align="right" width="350" src="https://cdn.discordapp.com/attachments/910941884497686530/937319684670378054/OP.png"> 
 
 
 
