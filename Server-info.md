@@ -41,7 +41,7 @@ There are a lot of features and many more are to come. We use [Custom Item](http
    <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901021448452321300/step_7_final.png">  
 
 9. You will be spawned in the Club Colony Spawn Area. Explore the place a bit and find **Section I**  
-   <img align="center" width="500" src="https://cdn.discordapp.com/attachments/927887912069136384/931939516565053500/2022-01-15_21.23.55.png">  
+   <img align="center" width="500" src="https://media.discordapp.net/attachments/956561644408930346/973544842183458856/unknown.png?width=1202&height=676">  
 
 10. Enter **Section I** and click on the "Non-existent" Player to start your survival journey.  
      <img align="center" width="500" src="https://cdn.discordapp.com/attachments/927887912069136384/931939930316353576/2022-01-15_21.26.08.png"> 
