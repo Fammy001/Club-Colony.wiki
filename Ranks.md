@@ -50,7 +50,7 @@ There are more ranks which can not be obtained easily. Those are:-
   * Required parameters:- Boost our discord server with a minimum of one boost.  
   * Access to /repair, /anvil, craft, /grindstone.  
   * Can sethome at 5 different places.  
-  * Gets ingame money of $25,000 per boost.  
+  * Gets ingame money of $20,000 per boost.  
 ### Staff Level-1
   * Fill up a form which might be out anytime and the Managers will select the eligible candidates.
   * Access to /kick, /tempban, /ban, /mute commands ingame.
