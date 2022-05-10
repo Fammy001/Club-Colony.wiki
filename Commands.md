@@ -2,7 +2,7 @@ All commands are written alphabet wise.
 
 **<> , ( ) , " " are not included in commands they are just to explain you**
 
-If you know any command this is not listed here please make a ticket on your [Discord Server ](https://discord.gg/YG6mw38n2k)or dm the owner we will list it here
+If you know any command this is not listed here please make a ticket on your [Discord Server ](https://discord.clubcolony.in/)or dm the owner we will list it here
 
 # /abandonallclaims
 This is delete all your claims after typing /abandonallclaims type "/abandonallclaims confirm" to delete all claims
