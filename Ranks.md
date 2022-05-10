@@ -1,5 +1,5 @@
 # Ranks
-There are free as well as paid ranks to buy paid ranks join [Discord](https://discord.gg/YG6mw38n2k)
+There are free as well as paid ranks to buy paid ranks join [Discord](https://discord.clubcolony.in/)
 
 ## Free ranks
 Players can get these ranks by levelling up on discord (by staying active in chat)
@@ -48,9 +48,9 @@ There are more ranks which can not be obtained easily. Those are:-
   * Access to /fly command.  
 ### Booster  
   * Required parameters:- Boost our discord server with a minimum of one boost.  
-  * Access to /repair, /anvil, craft, /grindstone.  
+  * Access to /repair, /anvil, /craft, /grindstone.  
   * Can sethome at 5 different places.  
-  * Gets ingame money of $20,000 per boost.  
+  * Gets in-game money of $20,000 per boost.  
 ### Staff Level-1
   * Fill up a form which might be out anytime and the Managers will select the eligible candidates.
   * Access to /kick, /tempban, /ban, /mute commands ingame.
