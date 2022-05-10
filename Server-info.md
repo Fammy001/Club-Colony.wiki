@@ -14,7 +14,7 @@ There are a lot of features and many more are to come. We use [Custom Item](http
 * Cracked support.
 * Java + Bedrock (phone) cross-play supported.
 * All version supported (join from any version of Minecraft)
-* Regular events & Giveaways on [Discord](https://discord.gg/YG6mw38n2k)
+* Regular events & Giveaways on [Discord](https://discord.clubcolony.in/)
 * We also have paid ranks which help us in funding the server directly.
 
 # How to join Club Colony SMP? (Java Edition)
