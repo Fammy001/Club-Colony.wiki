@@ -74,5 +74,5 @@ There are a lot of features and many more are to come. We use [Custom Item](http
 <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901021448452321300/step_7_final.png">  
 
 10.Now look around the spawn island and find this "Non-Existent" player and click on it to start your survival journey.  
-<img align="center" width="500" src="https://cdn.discordapp.com/attachments/927887912069136384/931939930316353576/2022-01-15_21.26.08.png">  
+<img align="center" width="500" src="![image](https://user-images.githubusercontent.com/100059906/167617371-c28db22e-94a8-447d-92a9-019e2ac0fcd6.png)">  
   
