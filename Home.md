@@ -10,3 +10,5 @@ What do you want to know about it?
 
 [Commands](https://github.com/Fammy001/Club-Colony/wiki/Commands)
 
+[Discord  Invite Link](https://discord.gg/DsWjRKHQun)
+
