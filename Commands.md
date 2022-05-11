@@ -88,41 +88,41 @@ Delete your home's. Type "/delhome <homename>" if you have more than 1 home
 * All ranks are allowed
 
 # /discord
-Gives you invite of our [Discord](https://discord.gg/YG6mw38n2k) server in-game
+Gives you an invite to our [Discord](https://discord.gg/DsWjRKHQun) server in-game
 
 ### Ranks Perks
-* All rank have access to it
+* All ranks have access to it
 
 # /discord link
-Gives you a 4 digit numerical code which you have to dm to "MC Servant" bot on our [Discord](https://discord.gg/YG6mw38n2k). After linking your account to [Discord](https://discord.gg/YG6mw38n2k) you will get member rank and more ranks after you level up on [Discord](https://discord.gg/YG6mw38n2k). To level up on [Discord](https://discord.gg/YG6mw38n2k) just chat and enjoy
+Gives you a 4-digit numerical code which you have to dm to the "MC Servant" bot on our [Discord](https://discord.gg/DsWjRKHQun). After linking your account to [Discord](https://discord.gg/DsWjRKHQun) you will get a member rank and more ranks after you level up on [Discord](https://discord.gg/DsWjRKHQun). To level up on [Discord](https://discord.gg/DsWjRKHQun) just chat and enjoy
 
 ### Ranks Perks
-* All rank have access to it
+* All ranks have access to it
 
 # /fly
 Enable fly mode. During fly mode players also don't take fall damage
 
 ### Ranks perks
 * VIP+, VIP++, Builder & Staff+ have access to this command
-* VIP++ has auto enable fly
+* VIP++ has auto-enable fly
 
 # /heal
-Heals your all heart and hunger. This command has 6 hour cooldown
+Heals your all heart and hunger. This command has a 6-hour cooldown
 
 ### Ranks Perks
-* Only VIP's have access to this command
+* Only VIPs have access to this command
 
 # /home
-Teleport you back to home
+Teleport you back home
 
 ### Ranks Perks
 * All ranks have access to this command
 
 # /ignore <playername>
-Tired of someone msg in server? don't want to see annoy people in chat? Use this commands to hide those players chat who annoy you
+Tired of someone msg on the server? don't want to see annoying people in chat? Use these commands to hide those players chat who annoy you
 
 ### Ranks Perks
-* All player have access to this command  
+* All players have access to this command  
 
 # /mobshop  
 This command allows you to spawn a villager or a zombie in the place you are standing making it easier for you to make a trading hall or any other farm very easily. The cost to spawn a villager is $10,000 and that of a zombie is $2,000.  
@@ -138,22 +138,22 @@ Pay a particular amount(money) to a particular person
 
 ### Ranks Perks
 * All ranks have access to this command
-* Members can also pay offline players and multiple player at a time
+* Members can also pay offline players and multiple players at a time
 
 # /repair
-Repair the tool/armor in your hand. This command has 6 hour cooldown on it
+Repair the tool/armor in your hand. This command has 6-hour cooldown on it
 
 ### Ranks Perks
-* Only VIP's have access to this command
+* Only VIPs have access to this command
 
 # /sethome
 The home command has many utilities. By typing /home you can teleport back to your home in an instant.
-### How to setup a home?
+### How to set up a home?
 Go to the place you want to set your home as. Then type /sethome (name of the home). If you don't give a name for your home it will be set as just **Home**.
-### How to setup multiple homes?
-You would want to setup multiple homes so that you can teleport to your places of utility across the SMP . To setup a new home just type /sethome (name of the home). Now to teleport to this home you have to type **/home (name of the home)**.
-### How many homes can you setup?
-The number of homes a player can setup depends on their rank in our discord server. The number of homes and their corresponding ranks is as follows:- 
+### How to set up multiple homes?
+You would want to set up multiple homes so that you can teleport to your places of utility across the SMP. To set up a new home just type /sethome (name of the home). Now to teleport to this home you have to type **/home (name of the home)**.
+### How many homes can you set up?
+The number of homes a player can set up depends on their rank in our discord server. The number of homes and their corresponding ranks is as follows:- 
  
 **Player**:- 1 home  
 **Child**:- 2 homes  
@@ -171,10 +171,10 @@ Just type /delhome (name of the home) and your home will be deleted.
 Open a shop menu anywhere 
 
 ### Ranks Perks
-* only VIP's have acces to this command because we have shop setup at spawn type "/spawn" to go to spawn
+* only VIPs have access to this command because we have a shop set up at spawn type "/spawn" to go to spawn
 
 # /spawn
-Teleport you to our server spawn where you can find alot of stuff
+Teleport you to our server spawn where you can find a lot of stuff
 
 ### Ranks Perks
 * All ranks have access to this command
@@ -183,71 +183,71 @@ Teleport you to our server spawn where you can find alot of stuff
 Send a teleport request to player
 
 ### Ranks Perks
-* All rank have access to it
+* All ranks have access to it
 
 ### /tpaccept
 Accept the teleport request of a player
 
 ### Ranks Perks
-* All rank have access to it
+* All ranks have access to it
 
 # /tpadecilne or /tpadeny
 Decline/deny the teleportion request of a player
 
 ### Ranks Perks
-* All rank have access to it
+* All ranks have access to it
 
 # tpahere <playername>
 Send a teleport request to a player to come at you
 
 ### Ranks Perks
-* All rank have access to it
+* All ranks have access to it
 
 # /trade <playername>
-Private trade with a player with a GUI, usefull when you want to give item to other player but there are alot people nearby
+Private trade with a player with a GUI, is useful when you want to give the item to other player but there are a lot of people nearby
 
 ### Ranks Perks
-* All rank have access to this command
+* All ranks have access to this command
 
 # /trapped
-If you stuck or trapped in someone else build use this command and it will teleport you outside of that claimed area
+If you are stuck or trapped in someone else build use this command and it will teleport you outside of that claimed area
 
 ### Ranks Perks
 * Member & above rank have access to it
 
 # /trust <playername>
 Give full access of your claim to a player
-note :- stand inside of the claim of which you want to give acces if you stand outside it will give access to your all claims
+note:- stand inside of the claim to which you want to give access if you stand outside it will give access to your all claims
 
 ### Ranks Perks
-* All rank have access to it
+* All ranks have access to it
 
 # /trustlist
 Show the list of people whom you gave access to your claims
 
 ### Ranks Perks
-* All rank have access to it
+* All ranks have access to it
 
 # /untrust <playername>
 untrust a player from your claim
 
 ### Ranks Perks
-* All rank have access to it
+* All ranks have access to it
 
 # /vanish
 Vanishes you from the server but you will still be able to play. Other players can't see you a good way to troll others
 
 ### Ranks Perks
 * VIP can use this command 
-* VIP+ can pvp during vanish
-* VIP++ can even see other vanish people
+* VIP+ can PVP during vanish
+* VIP++ can even see others vanish, people
 
 # /wrap pvp
-Teleport you to pvp area of our server
+Teleport you to the PVP area of our server
 
 ### Ranks Perks
-* All rank have access to it  
+* All ranks have access to it  
 
    
   
-If you know any command this is not listed here please make a ticket on your [Discord Server ](https://discord.gg/YG6mw38n2k)or dm the owner we will list it here
+If you know any command this is not listed here please make a ticket on your [Discord Server ](https://discord.gg/DsWjRKHQun)or dm the owner we will list it here
