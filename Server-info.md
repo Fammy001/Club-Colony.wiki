@@ -19,7 +19,7 @@ There are a lot of features and many more are to come. We use [Custom Item](http
 
 # How to join Club Colony SMP? (Java Edition)
 1. Open Minecraft
-     <img align="center" width="500" src="https://cdn.discordapp.com/attachments/948865139917082675/973785786149388288/20205188584456_1.jpg">
+     <img align="center" width="400" src="https://cdn.discordapp.com/attachments/948865139917082675/973785786149388288/20205188584456_1.jpg">
 2. Click on multiplayer  
    <img align="center" width="500" src="https://cdn.discordapp.com/attachments/839686116654448664/900936807624097842/unknown.png">
 3. Then click on Add server   
