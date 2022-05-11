@@ -1,26 +1,25 @@
 # What is Club Colony SMP?
-Club colony is a Minecraft SMP (survival multiplayer) server that is well maintained and we introduce some thing new every time. We offer a lag free server with best possible survival gameplay experience.
+Club colony is a Minecraft SMP (survival multiplayer) server that is well maintained and we introduce something new every time. We offer a lag-free server with the best possible survival gameplay experience.
 
 # Why to play in Club Colony?
-Club Colony focuses on the gameplay much more than anything. Any level of staff doesn't have creative so that they can't spoil the vanilla feel of the game. We are also not a full vanilla server, we do have plugins but not that which completely spoil the vanilla feeling. Its also not an anarchy server. We have rules and rule breakers are punished either by giving them tempban's or reseting there money or Inventory. We listen to our players and thats the reason we also have a long beta testing season in which all players can report the bugs(if any) in the server and help the owner to fix it as soon as possible. We also implement features that are on public demand (sometimes not).
+Club Colony focuses on the gameplay much more than anything. Any level of staff doesn't have creative so that they can't spoil the vanilla feel of the game. We are also not a full vanilla server, we do have plugins but not that which completely spoil the vanilla feeling. It's also not an anarchy server. We have rules and rule-breakers are punished either by giving them temp bans or resetting their money or Inventory. We listen to our players and that's the reason we also have a long beta testing season in which all players can report the bugs(if any) in the server and help the owner to fix it as soon as possible. We also implement features that are on public demand (sometimes not).
 
 # What are the features of Club Colony SMP?
-There are a lot of features and many more are to come. We use [Custom Item](https://polymart.org/r/1) for most of our custom item. Some of the main features are listed below:-
+There are a lot of features and many more are to come. We use [Custom Item](https://polymart.org/r/1) for most of our custom items. Some of the main features are listed below:-
 * Custom generated terrain and structures
-* Players cab get their Discord linked which in turn has a lot of features that helps you to manage your account from discord but first [link your discord](https://github.com/Fammy001/Club-Colony/wiki/Commands#discord-link) or else these features will not be available for you.
+* Players cab get their Discord linked which in turn has a lot of features that help you to manage your account from discord but first [link your discord](https://github.com/Fammy001/Club-Colony/wiki/Commands#discord-link) or else these features will not be available for you.
 * Crates (more coming soon)
 * All hostile mobs have a level which means a mob can range from level 1 to level 100. By killing these mobs you will have a good chance of earning some money( which solely depends on the level of the mob)
 * Daily and hourly bonuses.
 * Cracked support.
 * Java + Bedrock (phone) cross-play supported.
-* All version supported (join from any version of Minecraft)
+* All versions supported (join from any version of Minecraft)
 * Regular events & Giveaways on [Discord](https://discord.clubcolony.in/)
 * We also have paid ranks which help us in funding the server directly.
 
 # How to join Club Colony SMP? (Java Edition)
 
-1. Open Minecraft
-           <img align="center" width="400" src="https://cdn.discordapp.com/attachments/948865139917082675/973785786149388288/20205188584456_1.jpg">
+1. Open Minecraft         
 2. Click on multiplayer  
    <img align="center" width="500" src="https://cdn.discordapp.com/attachments/839686116654448664/900936807624097842/unknown.png">
 3. Then click on Add server   
@@ -29,7 +28,7 @@ There are a lot of features and many more are to come. We use [Custom Item](http
 4. Copy this IP: **play.clubcolony.in** and paste it in **Server Address**   
     <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901010345261428766/step_4_final.png">
 
-5. Now join the minecraft server, open the chat (by clicking **T**) and type /register **password**.  
+5. Now join the Minecraft server, open the chat (by clicking **T**), and type /register **password**.  
    (**NOTE**: Choose a strong password for your safety)  
    <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901029123479195658/mid_step_XD.PNG">
 
