@@ -9,9 +9,15 @@ What do you want to know about it?
 
 [Server Info](https://github.com/Fammy001/Club-Colony/wiki/Server-info)
 
+[Discord  Invite Link](https://discord.clubcolony.in/)
+
 [Ranks & their perks](https://github.com/Fammy001/Club-Colony/wiki/Ranks)
 
 [Commands](https://github.com/Fammy001/Club-Colony/wiki/Commands)
 
-[Discord  Invite Link](https://discord.clubcolony.in/)
+[Dungens](https://github.com/Fammy001/Club-Colony/wiki/Dungens)
+
+[Shop and Crates](https://github.com/Fammy001/Club-Colony/wiki/Shop-and-Crates)
+
+[Auctionhouse](https://github.com/Fammy001/Club-Colony/wiki/Auctionhouse)
 
