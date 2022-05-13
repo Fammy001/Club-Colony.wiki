@@ -41,11 +41,11 @@ There are a lot of features and many more are to come. We use [Custom Item](http
 8. Open the Club Colony Discord Server and DM these 4-digit codes to the bot **MC Servant**  
    <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901021448452321300/step_7_final.png">  
 
-9. You will be spawned in the Club Colony Spawn Area. Explore the place a bit and find **Section I**  
-   <img align="center" width="500" src="https://media.discordapp.net/attachments/956561644408930346/973544842183458856/unknown.png?width=1202&height=676">  
+9. You will be spawned in the Club Colony Spawn Area. Go down the stairs you will find **click to start** NPC 
+   <img align="center" width="500" src="https://cdn.discordapp.com/attachments/896772813715812362/973550709536616548/2022-05-10.png?width=1202&height=676">  
 
-10. Enter **Section I** and click on the "Non-existent" Player to start your survival journey.  
-     <img align="center" width="500" src="https://media.discordapp.net/attachments/956561644408930346/973545644402810910/unknown.png?width=1202&height=676"> 
+10. click on the NPC to start your survival journey.  
+     <img align="center" width="500" src="https://cdn.discordapp.com/attachments/896772813715812362/973551272114388992/2022-05-10_1.png?width=1202&height=676"> 
 
 # How to join server (Bedrock/pocket edition)
   1.Open Minecraft
@@ -59,8 +59,8 @@ There are a lot of features and many more are to come. We use [Custom Item](http
 4.Click on **Add Server**  
 <img align="center" width="500" src="https://cdn.discordapp.com/attachments/569492170298490881/903167664510357504/step3.jpg">  
 
-5.Type the ip which is **play.clubcolony.in** and the port **26005**  
-<img align="center" width="500" src="https://cdn.discordapp.com/attachments/886449759001387019/903158694932525106/Screenshot_2021-10-28-11-13-54-93_5c8300b655012b1930f2e0a7b81bf6a9.jpg">  
+5.Type the ip which is **play.clubcolony.in** and the port **20040**  
+<img align="center" width="500" src="https://cdn.discordapp.com/attachments/896772813715812362/974650326504341554/Screenshot_20220513-180154_1.png">  
 
 6.After entering the minecraft server type /register **password** to create your own personal password for your account.  
 <img align="center" width="500" src="https://cdn.discordapp.com/attachments/886449759001387019/903158694714425364/Screenshot_2021-10-28-11-18-17-44_5c8300b655012b1930f2e0a7b81bf6a9.jpg">   
@@ -75,5 +75,5 @@ There are a lot of features and many more are to come. We use [Custom Item](http
 <img align="center" width="500" src="https://cdn.discordapp.com/attachments/854007016962654230/901021448452321300/step_7_final.png">  
 
 10.Now look around the spawn island and find this "Non-Existent" player and click on it to start your survival journey.  
-<img align="center" width="500" src="https://media.discordapp.net/attachments/956561644408930346/973545644402810910/unknown.png?width=1202&height=676">  
+<img align="center" width="500" src="https://cdn.discordapp.com/attachments/896772813715812362/973551272114388992/2022-05-10_1.png?width=1202&height=676">  
   
