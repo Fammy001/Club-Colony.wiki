@@ -8,9 +8,9 @@ Dungens are the place where you can find level mobs which drops money. Higher is
 To enter in dungens you have to buy specific dungen subscription. For Example : To enter in Overworld dungen, you have to buy overworld dungen Subscription.
 You will find **Dungens Subscriptions** NPC on the ship which is next to stairs behind CCS Board at the Spawn.
 
-![dungen_subscription](https://discord.com/channels/@me/896772813715812362/974620938656161842)
+<img align="centre" width="500" src="https://discord.com/channels/@me/896772813715812362/974620938656161842">
 
 # What is Dungen Teleporter?
 After buying the required Subscription you can use the **Dungen Teleporter** in the side ship to teleport to dungens..
 
-![dungen_teleporter](https://discord.com/channels/@me/896772813715812362/974620938656161842)
+<img align="centre" width="500" src="https://discord.com/channels/@me/896772813715812362/974620938656161842">
