@@ -1,8 +1,9 @@
                                 Welcome to the Club-Colony wiki!
-  
-<img align="center" width="700" src="https://media.discordapp.net/attachments/948865139917082675/973785017157316679/standard_2.gif">  
-
+ 
 Club colony is a Minecraft SMP (survival multiplayer) server that is well maintained and we introduce something new every time. We offer a lag-free server with the best possible survival gameplay experience.
+
+<img align="center" width="700" src="https://media.discordapp.net/attachments/948865139917082675/973785017157316679/standard_2.gif">
+
 
 What do you want to know about it?
 
