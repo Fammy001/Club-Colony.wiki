@@ -20,4 +20,5 @@
 * [The Daily Rewards Shop](https://github.com/Fammy001/Club-Colony/wiki/Shop-and-Crates#THE-DAILY-REWARDS-SHOP)  
 * [The XP Shop](https://github.com/Fammy001/Club-Colony/wiki/Shop-and-Crates#THE-XP-SHOP)  
 * [The OP Potions Shop](https://github.com/Fammy001/Club-Colony/wiki/Shop-and-Crates#THE-OP-POTIONS-SHOP)
-## [Auctionhouse](https://github.com/Fammy001/Club-Colony/wiki/Auctionhouse)  
+## [Auctionhouse](https://github.com/Fammy001/Club-Colony/wiki/Auctionhouse)
+## [Custom Crafting](https://github.com/Fammy001/Club-Colony/wiki/Custom-Crafting)  
