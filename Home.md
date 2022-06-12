@@ -21,4 +21,4 @@ What do you want to know about it?
 
 [Auctionhouse](https://github.com/Fammy001/Club-Colony/wiki/Auctionhouse)
 
-## [Custom Crafting](https://github.com/Fammy001/Club-Colony/wiki/Custom-Crafting)
+[Custom Crafting](https://github.com/Fammy001/Club-Colony/wiki/Custom-Crafting)
