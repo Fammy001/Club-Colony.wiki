@@ -40,7 +40,7 @@ You can craft the following listed items..
 * Refer image to know how to place these materials in crafting table.
 
 ## _**Metal Armor Tier 2**_
-After wearing this armor you will get following effects for infinite duration..
+After wearing fu  set of this armor you will get following effects for infinite duration..
 * Speed 1 
 * Resistance 1
 ## **Metal Helmet Tier 2**
@@ -63,3 +63,28 @@ After wearing this armor you will get following effects for infinite duration..
 * 20 Enchanted Iron Ingot
 * 20 Enchanted Iron Blocks
 * 1 Metal Boots Tier 1
+
+## _**Metal Armor Tier 3**_
+After wearing full set of this armor you will get following effects for infinite duration..
+* Speed 2 
+* Resistance 2
+## **Metal Helmet Tier 3**
+**Materials Required to craft :-** <img align="right" width="350" src="https://media.discordapp.net/attachments/910941804327739472/986837027804823572/unknown.png">
+* 20 Enchanted Iron Ingot
+* 20 Enchanted Iron Blocks
+* 1 Metal Helmet Tier 2
+## **Metal Chestplate Tier 3**
+**Materials Required to craft :-** <img align="right" width="350" src="https://media.discordapp.net/attachments/910941804327739472/986837028257792040/unknown.png">
+* 20 Enchanted Iron Ingot
+* 20 Enchanted Iron Blocks
+* 1 Metal Chestplate Tier 2
+## **Metal Leggins Tier 3**
+**Materials Required to craft :-** <img align="right" width="350" src="https://media.discordapp.net/attachments/910941804327739472/986837028740157461/unknown.png">
+* 20 Enchanted Iron Ingot
+* 20 Enchanted Iron Blocks
+* 1 Metal Leggins Tier 2
+## **Metal Boots Tier 3**
+**Materials Required to craft :-** <img align="right" width="350" src="https://media.discordapp.net/attachments/910941804327739472/986837029088272435/unknown.png">
+* 20 Enchanted Iron Ingot
+* 20 Enchanted Iron Blocks
+* 1 Metal Boots Tier 2
