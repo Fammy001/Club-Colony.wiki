@@ -19,27 +19,27 @@ Currently there are 8 free ranks which you can get, those are:-
 ## Paid Ranks
 
 There are 3 paid ranks too which helps the server directly, those are:-
-### 1) VIP  
-  * Prize:- ₹100
+### 1) VIP [₹200/3 months]
   * Instantly credited with 50k money.
+  * More daily/weekly rewards.
   * Access to various custom commands such as /shop, /enderchest and /craft
   * No afk kick
   * Can buy 1 week dungens subscription
   * can sell upto 15 items at a time in auction house
   * Players can have a set home of upto 10.
-### 2) VIP+  
-  * Prize:- ₹250
+### 2) VIP+ [₹400/3 months]
   * Instantly credited with 150k money.
   * All vip perks included
+  * More daily/weekly rewards.
   * Access to various commands such as /repair, /vanish, /fly
   * Players can have a sethome of upto 20.
   * can sell upto 20 items at a time in auction house
   * Can buy 1 month dungens subscription
   * Mods will be able to see your inventory but wont be able to modify it.
-### 3) VIP++
-  * Prize:- ₹500
+### 3) VIP++ [₹800/3 months]
   * Instantly credited with 300k money.
   * All vip+ perks included
+  * More daily/weekly rewards.
   * Access to various commands such as /heal
   * Fly mode is enabled automatically when you join the game.
   * Players can have infinite amount of homes.
