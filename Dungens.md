@@ -33,7 +33,7 @@ In Overworld Dungen you will find mobs which are present in overworld..
 # The Nether Dungen
 In Nether Dungen you will find mobs which are present in Nether..
 <img align="right" width="250" src="https://media.discordapp.net/attachments/896772813715812362/974672509729398844/kk.png?width=808&height=448">
-<br/>Like-
+<br/>Like- <img align="right" width="250" src="https://media.discordapp.net/attachments/921998191799459930/993927474142531784/2022-07-05_11.02.24.png">
 <br/>* Hoglin
 <br/>* Piglin
 <br/>* Zombified Piglin
@@ -41,3 +41,9 @@ In Nether Dungen you will find mobs which are present in Nether..
 <br/>* Blaze
 <br/>* Wither Skeleton
 
+# The End Dungen
+In End Dungen you will find mobs which are present in End World..
+<img align="right" width="250" src="https://media.discordapp.net/attachments/921998191799459930/993927474142531784/2022-07-05_11.02.24.png">
+<br/>Like- <img align="right" width="250" src="https://media.discordapp.net/attachments/921998191799459930/993928810942713968/2022-07-05_11.07.45.png">
+<br/>* Enderman
+<br/>* Shulkers
