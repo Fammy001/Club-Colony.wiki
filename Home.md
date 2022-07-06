@@ -17,7 +17,10 @@ What do you want to know about it?
 
 [Dungens](https://github.com/Fammy001/Club-Colony/wiki/Dungens)
 
-[Shop and Crates](https://github.com/Fammy001/Club-Colony/wiki/Shop-and-Crates)
+[Shops](https://github.com/Fammy001/Club-Colony/wiki/Shops)
+
+[Crates]
+(https://github.com/Fammy001/Club-Colony/wiki/Crates)
 
 [Auctionhouse](https://github.com/Fammy001/Club-Colony/wiki/Auctionhouse)
 
