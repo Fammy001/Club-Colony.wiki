@@ -19,8 +19,7 @@ What do you want to know about it?
 
 [Shops](https://github.com/Fammy001/Club-Colony/wiki/Shops)
 
-[Crates
-(https://github.com/Fammy001/Club-Colony/wiki/Crates)
+[Crates](https://github.com/Fammy001/Club-Colony/wiki/Crates)
 
 [Auctionhouse](https://github.com/Fammy001/Club-Colony/wiki/Auctionhouse)
 
