@@ -5,17 +5,24 @@ There are free as well as paid ranks to buy paid ranks join [Discord](https://di
 Players can get these ranks by levelling up on discord (by staying active in chat)
 Currently there are 8 free ranks which you can get, those are:-
 1) ***Player***- Players get this rank as soon as they join the server. This is a default rank which basically has no major significance.
+<br/>---> Can set 1 home.
 2) ***Member***- Players get this rank after linking their Minecraft account to our Discord server. 
 3) ***Newbie***- Players get this rank when they reach **level 5** on Discord.
 4) ***Child***-  Players get this rank when they reach **level 10** on Discord.
+<br/>---> Can set upto 2 homes.
 5) ***Teen***-   Players get this rank when they reach **level 15** on Discord.
 6) ***Adult***-  Players get this rank when they reach **level 20** on Discord.
+<br/>---> Can set upto 3 homes.
 7) ***Adult II***-Players get this rank when they reach **level 25** on Discord.
 8) ***Parent***- Players get this rank when they reach **level 30** on Discord.
 9) ***Parent II***-Players get this rank when they reach **level 35** on Discord.  
-10) ***Grandparent***-Players get this rank when they reach **level 40** on Discord.  
-11) ***God***-    Players get this rank when they reach **level 50** on Discord.  
+10) ***Grandparent***-Players get this rank when they reach **level 40** on Discord.
+<br/>---> Can set upto 4 homes.
+11) ***God***-    Players get this rank when they reach **level 50** on Discord.
+<br/>---> Can set upto 5 homes.
 12) ***Universe***-Players get this rank when they reach **level 60** on Discord.
+<br/>---> Can set upto 6 homes.
+
 ## Paid Ranks
 
 There are 3 paid ranks too which helps the server directly, those are:-
@@ -60,7 +67,8 @@ There are more ranks which can not be obtained easily. Those are:-
   * Required parameters:- Boost our discord server with a minimum of one boost.  
   * Access to /repair, /anvil, /craft, /grindstone.  
   * Can sethome at 5 different places.  
-  * Gets in-game money of $20,000 per boost.  
+  * Gets in-game money of $10,000 per boost.  
+  * Can set upto 7 homes.
 ### Staff Level-1
   * Fill up a form which might be out anytime and the Managers will select the eligible candidates.
   * Access to /kick, /tempban, /ban, /mute commands ingame.
